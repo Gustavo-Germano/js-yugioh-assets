@@ -92,10 +92,8 @@
 
 .rpgui-button.golden:before {
   white-space: nowrap;
-  display: inline-block;
   content: "";
   width: 34px;
-  display: block;
   height: 110%;
   background: transparent url("../assets/rpg/button-golden-left.png") no-repeat
     right center;
